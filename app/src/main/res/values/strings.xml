@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Orble</string>
+    <string name="play">PLAY</string>
+    <string name="score_label">SCORE</string>
+    <string name="high_score_label">HIGH SCORE</string>
+    <string name="game_over">GAME OVER</string>
+    <string name="retry">RETRY</string>
+    <string name="menu">MENU</string>
+</resources>

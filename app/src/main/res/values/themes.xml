@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Orble" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/orble_primary</item>
+        <item name="colorPrimaryDark">@color/orble_primary_dark</item>
+        <item name="colorAccent">@color/orble_accent</item>
+        <item name="android:windowBackground">@color/orble_background</item>
+        <item name="android:statusBarColor">@color/orble_background</item>
+        <item name="android:navigationBarColor">@color/orble_background</item>
+    </style>
+
+    <style name="Theme.Orble.Fullscreen" parent="Theme.Orble">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>

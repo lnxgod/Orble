@@ -1,0 +1,2 @@
+-keepclassmembers class com.orble.game.** { *; }
+-keep class com.orble.game.engine.** { *; }

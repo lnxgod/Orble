@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/orble_background">
+
+    <!-- GLSurfaceView gets inserted here -->
+    <FrameLayout
+        android:id="@+id/gameContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- HUD Overlay -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingTop="48dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/score_label"
+            android:textSize="12sp"
+            android:textColor="@color/orble_text_secondary"
+            android:letterSpacing="0.3" />
+
+        <TextView
+            android:id="@+id/scoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="48sp"
+            android:textColor="@color/orble_text"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-condensed"
+            android:shadowColor="@color/orble_accent"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="15" />
+
+        <TextView
+            android:id="@+id/comboText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            android:textColor="@color/orble_glow_orange"
+            android:textStyle="bold"
+            android:visibility="gone"
+            android:shadowColor="@color/orble_glow_orange"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="10" />
+    </LinearLayout>
+
+    <!-- Game Over Overlay -->
+    <LinearLayout
+        android:id="@+id/gameOverLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#CC0A0A1A"
+        android:visibility="gone"
+        android:padding="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/game_over"
+            android:textSize="52sp"
+            android:textColor="@color/orble_glow_orange"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-condensed"
+            android:shadowColor="@color/orble_glow_orange"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="20"
+            android:letterSpacing="0.2" />
+
+        <TextView
+            android:id="@+id/finalScoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="28sp"
+            android:textColor="@color/orble_text"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:id="@+id/highScoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textColor="@color/orble_accent"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/retryButton"
+            android:layout_width="200dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="40dp"
+            android:text="@string/retry"
+            android:textSize="18sp"
+            android:textColor="@color/orble_background"
+            android:backgroundTint="@color/orble_accent"
+            android:textStyle="bold"
+            android:letterSpacing="0.2" />
+
+        <Button
+            android:id="@+id/menuButton"
+            android:layout_width="200dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/menu"
+            android:textSize="18sp"
+            android:textColor="@color/orble_text_secondary"
+            android:backgroundTint="@color/orble_surface"
+            android:letterSpacing="0.2" />
+    </LinearLayout>
+
+</FrameLayout>
